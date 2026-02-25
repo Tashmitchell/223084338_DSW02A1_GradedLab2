@@ -1,0 +1,58 @@
+body {
+    font-family: "Comic Sans MS", cursive;
+
+}
+
+div.id {
+    background-color: yellow;
+}
+
+div,
+span {
+    border: 2px solid black;
+
+
+}
+
+span.class {
+    font-style: italic;
+}
+
+#H {
+    width: 33.33%;
+    margin: auto;
+    margin: 10px auto;
+    text-align: right;
+}
+
+body>div {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+div:nth-child(3) {
+    display: flex;
+    flex-wrap: row;
+    align-items: flex-start;
+    gap: 10px;
+    justify-content: flex-end;
+
+}
+
+div:nth-child(3)>span:first-of-type {
+    margin-left: auto;
+}
+
+body>div>div:nth-child(3)>.id {
+    width: 70px;
+}
+
+#class {
+    width: 90px;
+}
+
+div:nth-of-type(2) {
+    display: flex;
+    justify-content: right;
+}
